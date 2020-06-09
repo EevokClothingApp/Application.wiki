@@ -5,6 +5,10 @@ Welcome to the **EEVOK CLOTHING APPLICATION** wiki!
 This is an online platform to browse, purchase and manage products of EEVOK CLOTHING for customers and admins.
 This application may help customers to purchase items from this store and may help company owners to manage and increase their sales.
 
+
+***
+
+
 **Project Relevant Links**
 * Scrum : https://fos-uop.atlassian.net/secure/RapidBoard.jspa?rapidView=21
 
