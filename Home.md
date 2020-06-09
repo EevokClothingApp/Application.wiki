@@ -4,7 +4,9 @@ Welcome to the **EEVOK CLOTHING APPLICATION** wiki!
 
 This is an online platform to browse, purchase and manage products of EEVOK CLOTHING for customers and admins.
 This application may help customers to purchase items from this store and may help company owners to manage and increase their sales.
-
+Designing by Group 5 for CS311 Project
+Department of Statistics and Computer Science,
+Faculty of Science, University of Peradeniya.
 
 ***
 
@@ -21,3 +23,6 @@ This application may help customers to purchase items from this store and may he
 [Architecture Diagram](https://drive.google.com/file/d/1P3wUa6neQyGAReX5UdKX4vca-e78P855/view?usp=sharing)
 
 [ER Diagram](https://drive.google.com/file/d/1mikctqOO7_CjxKGvyegpb3W3OWEtmRLc/view?usp=sharing)
+
+
+***
