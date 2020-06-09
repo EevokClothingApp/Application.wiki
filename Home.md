@@ -8,7 +8,7 @@ This application may help customers to purchase items from this store and may he
 **Project Relevant Links**
 * Scrum : https://fos-uop.atlassian.net/secure/RapidBoard.jspa?rapidView=21
 
-**Project Design **
+**Project Design**
 
 [Architecture Diagram](https://drive.google.com/file/d/1P3wUa6neQyGAReX5UdKX4vca-e78P855/view?usp=sharing)
 
