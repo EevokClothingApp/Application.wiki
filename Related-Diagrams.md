@@ -13,3 +13,7 @@
 **Class Diagram**
 
 <img src="https://i.pinimg.com/564x/87/3b/aa/873baad0b3f229d09f3ccabf9cb839a0.jpg" width="600">
+
+**State Transition Diagram**
+
+<img src="https://www.conceptdraw.com/How-To-Guide/picture/state-diagram-uml-online-store.png" width="800">
