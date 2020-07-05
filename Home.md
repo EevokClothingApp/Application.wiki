@@ -20,13 +20,3 @@ Faculty of Science, University of Peradeniya.
 
 
 ***
-
-
-**Project Design**
-
-[Architecture Diagram](https://drive.google.com/file/d/1P3wUa6neQyGAReX5UdKX4vca-e78P855/view?usp=sharing)
-
-[ER Diagram](https://drive.google.com/file/d/1mikctqOO7_CjxKGvyegpb3W3OWEtmRLc/view?usp=sharing)
-
-
-***
